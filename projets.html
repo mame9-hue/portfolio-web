@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Projets — Mame Binta NIANG</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li><a href="apropos.html">À PROPOS</a></li>
+        <li><a href="competences.html">MES COMPÉTENCES</a></li>
+        <li><a href="projets.html">MES PROJETS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="projects">
+
+        <h1>Mes projets</h1>
+        <p class="intro" style="color:#94a3b8; margin-bottom: 20px;">
+            Voici les projets que j'ai réalisés. Clique sur une image pour l'agrandir.
+        </p>
+
+        <!-- Compteur de projets animé -->
+        <div class="compteur-box">
+            <span class="compteur-nombre" id="compteur-projets" data-cible="3">0</span>
+            <span class="compteur-texte">projets réalisés</span>
+        </div>
+
+        <div class="project-grid">
+
+            <!-- PROJET 1 : Git en équipe -->
+            <div class="project-card">
+                <div class="project-card-img" onclick="ouvrirLightbox('images/projet1.jpg', 'Projet Git en équipe')">
+                    <img src="images/projet1.jpg" alt="Projet Git en équipe">
+                </div>
+                <div class="project-card-body">
+                    <h3>Projet Git en équipe</h3>
+                    <p>
+                        Travail collaboratif en classe pour apprendre Git et GitHub.
+                        J'ai appris à travailler en équipe sur un même dépôt.
+                    </p>
+                    <p class="tech">Technologies : Git, GitHub, Terminal</p>
+                    <button class="btn-voir-plus" onclick="voirPlus('extra-git')">Voir plus ▼</button>
+                    <div class="extra-info" id="extra-git">
+                        <strong>Détails :</strong><br>
+                        Dans ce projet, nous avons appris à cloner un dépôt, créer des branches,
+                        faire des pull requests et résoudre des conflits de fusion.
+                        C'était ma première expérience de collaboration avec un outil de versioning professionnel.
+                        <br><br>
+                        <strong>Ce que j'ai appris :</strong> travail en équipe, discipline dans les commits,
+                        gestion des branches.
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJET 2 : OpenDataCamp -->
+            <div class="project-card">
+                <div class="project-card-img" onclick="ouvrirLightbox('images/projet2.jpg', 'OpenDataCamp Data et IA')">
+                    <img src="images/projet2.jpg" alt="OpenDataCamp Data et IA">
+                </div>
+                <div class="project-card-body">
+                    <h3>OpenDataCamp (Data & IA)</h3>
+                    <p>
+                        Participation à une formation intensive d'une semaine sur la Data Science
+                        et l'intelligence artificielle avec utilisation de GPU pour l'entraînement de modèles.
+                    </p>
+                    <p class="tech">Technologies : Python, Jupyter Notebook, GPU Computing</p>
+                    <button class="btn-voir-plus" onclick="voirPlus('extra-camp')">Voir plus ▼</button>
+                    <div class="extra-info" id="extra-camp">
+                        <strong>Détails :</strong><br>
+                        Travail en équipe sur un workshop utilisant le modèle SAM
+                        (Segment Anything Model). Nous avons utilisé des GPU pour exécuter
+                        des tâches lourdes de segmentation d'images.
+                        <br><br>
+                        Le projet consistait à :
+                        <br>— tester un modèle de segmentation d'images
+                        <br>— générer des masques d'objets
+                        <br>— convertir les masques en boîtes englobantes pour évaluation
+                        <br><br>
+                        <strong>Ce que j'ai appris :</strong> utilisation de GPU,
+                        travail en équipe sur un projet IA, gestion de modèles de deep learning.
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJET 3 : Exercices HTML/CSS -->
+            <div class="project-card">
+                <div class="project-card-img" onclick="ouvrirLightbox('images/projet3.png', 'Exercice HTML CSS')">
+                    <img src="images/projet3.png" alt="Exercice HTML CSS">
+                </div>
+                <div class="project-card-body">
+                    <h3>Exercices de formation web</h3>
+                    <p>
+                        Exercices pratiques en HTML, CSS pour améliorer
+                        mes bases en développement web.
+                    </p>
+                    <p class="tech">Technologies : HTML5, CSS3</p>
+                    <button class="btn-voir-plus" onclick="voirPlus('extra-exos')">Voir plus ▼</button>
+                    <div class="extra-info" id="extra-exos">
+                        <strong>Détails :</strong><br>
+                        Ces exercices couvrent : la mise en page avec Flexbox et Grid,
+                        les animations CSS, la création de formulaires, etc.
+                        <br><br>
+                        <strong>Ce que j'ai appris :</strong> syntaxe CSS avancée.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 My Portfolio — Tous droits réservés</p>
+    <p>Fait avec ❤️ en HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

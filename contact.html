@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Mame Binta NIANG</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li><a href="apropos.html">À PROPOS</a></li>
+        <li><a href="competences.html">MES COMPÉTENCES</a></li>
+        <li><a href="projets.html">MES PROJETS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="contact">
+
+        <h1>Contact</h1>
+        <p style="color:#94a3b8; margin-bottom: 25px;">
+            Tu peux m'envoyer un message directement ici :
+        </p>
+
+        <form id="contact-form" novalidate>
+
+            <input type="text" id="nom" placeholder="Ton nom *" required>
+            <input type="text" id="prenom" placeholder="Ton prénom *" required>
+            <input type="email" id="email" placeholder="Ton adresse e-mail *" required>
+            <input type="text" id="sujet" placeholder="Sujet *" required>
+            <textarea id="message" placeholder="Ton message *" rows="6" required></textarea>
+
+            <div id="form-message"></div>
+
+            <button type="submit">Envoyer ✉️</button>
+
+        </form>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 My Portfolio — Tous droits réservés</p>
+    <p>Fait avec ❤️ en HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

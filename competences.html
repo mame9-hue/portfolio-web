@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Compétences — Mame Binta NIANG</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li><a href="apropos.html">À PROPOS</a></li>
+        <li><a href="competences.html">MES COMPÉTENCES</a></li>
+        <li><a href="projets.html">MES PROJETS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="competences">
+
+        <h1>Mes compétences</h1>
+        <p style="color:#94a3b8; margin-bottom: 30px;">
+            Clique sur "Détails" pour en savoir plus sur chaque compétence.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>📄 HTML5</h3>
+                <p>Structure de base de toutes les pages web.</p>
+                <div class="niveau-label">Niveau : Débutant avancé — 40%</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="40"></div></div>
+                <button class="btn-toggle" onclick="toggleDetails('det-html')">Détails ▼</button>
+                <div class="detail-cache" id="det-html">
+                    J'utilise HTML5 pour structurer mes pages : balises sémantiques,
+                    formulaires, navigation multi-pages. Je travaille encore sur
+                    l'accessibilité et les bonnes pratiques avancées.
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>🎨 CSS3</h3>
+                <p>Permet de styliser les pages web et créer des designs modernes.</p>
+                <div class="niveau-label">Niveau : Débutant avancé — 40%</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="40"></div></div>
+                <button class="btn-toggle" onclick="toggleDetails('det-css')">Détails ▼</button>
+                <div class="detail-cache" id="det-css">
+                    Je maîtrise Flexbox, Grid, les animations CSS et le responsive design.
+                    J'apprends à créer des designs attrayants comme ce portfolio.
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>🌐 JavaScript</h3>
+                <p>Permet de rendre les sites interactifs et dynamiques.</p>
+                <div class="niveau-label">Niveau : Débutant — 30%</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="30"></div></div>
+                <button class="btn-toggle" onclick="toggleDetails('det-js')">Détails ▼</button>
+                <div class="detail-cache" id="det-js">
+                    Je commence à apprendre JavaScript : manipulation du DOM,
+                    événements, validation de formulaires et affichage/masquage d'éléments.
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>🐍 Python</h3>
+                <p>Langage puissant utilisé en data, IA et développement web.</p>
+                <div class="niveau-label">Niveau : Débutant — 35%</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="35"></div></div>
+                <button class="btn-toggle" onclick="toggleDetails('det-py')">Détails ▼</button>
+                <div class="detail-cache" id="det-py">
+                    J'apprends Python à travers mes cours de Data et IA : variables,
+                    boucles, fonctions et les bases de la manipulation de données.
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>🔧 Git & GitHub</h3>
+                <p>Gestion de versions et travail collaboratif en équipe.</p>
+                <div class="niveau-label">Niveau : Débutant — 40%</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="40"></div></div>
+                <button class="btn-toggle" onclick="toggleDetails('det-git')">Détails ▼</button>
+                <div class="detail-cache" id="det-git">
+                    J'ai travaillé en équipe avec Git lors d'un projet collaboratif en classe.
+                    Je sais créer des dépôts, faire des commits et publier sur GitHub Pages.
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>💬 Communication & Leadership</h3>
+                <p>Compétence humaine essentielle pour travailler en équipe.</p>
+                <div class="niveau-label">Niveau : Débutante — 40%</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="40"></div></div>
+                <button class="btn-toggle" onclick="toggleDetails('det-com')">Détails ▼</button>
+                <div class="detail-cache" id="det-com">
+                    Je suis un peu à l'aise pour prendre la parole,
+                    communiquer clairement en français, anglais ou wolof selon le contexte.
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>🌍 Langues</h3>
+                <p style="margin-bottom:16px;">4 langues parlées à différents niveaux.</p>
+
+                <div class="niveau-label">Wolof — Langue maternelle (90%)</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="90"></div></div>
+
+                <div class="niveau-label">🇫🇷 Français — Courant (70%)</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="70"></div></div>
+
+                <div class="niveau-label">🇬🇧 Anglais — Intermédiaire (40%)</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="40"></div></div>
+
+                <div class="niveau-label">🇸🇦 Arabe — Élémentaire (25%)</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="25"></div></div>
+
+                <button class="btn-toggle" onclick="toggleDetails('det-lang')" style="margin-top:14px;">Détails ▼</button>
+                <div class="detail-cache" id="det-lang">
+                    Cette diversité linguistique est un atout majeur dans le monde
+                    professionnel et dans les relations internationales.
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>📊 Marketing digital</h3>
+                <p>Stratégies pour promouvoir des produits et services en ligne.</p>
+                <div class="niveau-label">Niveau : Notions — 20%</div>
+                <div class="barre-fond"><div class="barre barre-anim" data-niveau="20"></div></div>
+                <button class="btn-toggle" onclick="toggleDetails('det-mkt')">Détails ▼</button>
+                <div class="detail-cache" id="det-mkt">
+                    J'ai des notions de base en marketing digital : réseaux sociaux,
+                    personal branding, et stratégies de communication en ligne.
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 My Portfolio — Tous droits réservés</p>
+    <p>Fait avec ❤️ en HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
